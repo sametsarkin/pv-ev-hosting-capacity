@@ -1,5 +1,7 @@
 # Joint PV–EV hosting capacity of a residential LV feeder (Türkiye)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24780764.svg)](https://doi.org/10.5281/zenodo.24780764)
+
 Simulation code and results for the article
 
 > A. S. Sarkın, *Joint hosting capacity of rooftop photovoltaics and electric vehicle charging in
@@ -75,5 +77,8 @@ Code: MIT License (see `LICENSE`). Result files: CC BY 4.0.
 
 ## Citation
 
-Please cite the article above. A citable archive with a DOI is available via Zenodo
-(link to be added after the first release).
+Please cite the article above. The code and results are archived on Zenodo:
+
+> A. S. Sarkın, *pv-ev-hosting-capacity: Simulation code and results for the joint PV–EV hosting
+> capacity of a residential LV feeder (Türkiye)*, Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.24780764
