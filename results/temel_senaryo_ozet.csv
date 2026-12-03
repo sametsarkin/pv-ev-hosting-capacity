@@ -1,0 +1,10 @@
+konut_sayisi,55
+V_min_pu,0.9757287464218259
+V_maks_pu,1.0648824201557927
+gerilim_ihlali_adim_x_konut,0
+tepe_yuk_kW,59.67301593741206
+tepe_saat,09:25
+trafo_kVA,800.0
+trafo_maks_yuklenme_yuzde,7.8440524852236
+hat_maks_yuklenme_yuzde,41.30487301649986
+en_yuklu_hat,line27

@@ -1,0 +1,37 @@
+strateji,ad,durum,HC_yuzde,GA95_alt,GA95_ust,baskin_ihlal,baskin_ihlal_olasilik,kisilan_enerji_yuzde_HC,yakinsamayan_adim
+S0,Temel,PV,29.44,27.63,30.68,asiri_gerilim,0.11,0.00,0
+S0,Temel,EV,31.11,28.05,33.49,hat_asiri,0.06,0.00,0
+S0,Temel,PV+EV,27.69,26.18,29.49,asiri_gerilim,0.04,0.00,0
+S1,Akıllı (yayılmış) şarj,PV,29.44,27.69,30.62,asiri_gerilim,0.11,0.00,0
+S1,Akıllı (yayılmış) şarj,EV,100.00,100.00,100.00,yok,0.00,0.00,0
+S1,Akıllı (yayılmış) şarj,PV+EV,29.44,27.79,30.73,asiri_gerilim,0.11,0.00,0
+S2,Volt-VAR,PV,37.76,36.00,40.23,asiri_gerilim,0.08,0.00,0
+S2,Volt-VAR,EV,31.11,27.88,33.39,hat_asiri,0.06,0.00,0
+S2,Volt-VAR,PV+EV,31.82,28.81,33.94,hat_asiri,0.05,0.00,0
+S3,Volt-VAR + Volt-Watt,PV,64.62,63.03,67.01,hat_asiri,0.06,7.67,0
+S3,Volt-VAR + Volt-Watt,EV,31.11,27.88,33.45,hat_asiri,0.06,0.00,0
+S3,Volt-VAR + Volt-Watt,PV+EV,33.06,30.41,35.64,hat_asiri,0.08,3.00,0
+S4,"Kaynak 1,02 pu",PV,55.58,53.74,57.66,hat_asiri,0.08,0.00,0
+S4,"Kaynak 1,02 pu",EV,28.48,24.65,30.59,hat_asiri,0.05,0.00,0
+S4,"Kaynak 1,02 pu",PV+EV,31.64,29.55,33.74,hat_asiri,0.06,0.00,0
+S5,"Batarya
+öz tüketim",PV,31.82,29.09,34.55,asiri_gerilim,0.06,0.00,0
+S5,"Batarya
+öz tüketim",EV,31.11,27.88,33.39,hat_asiri,0.06,0.00,0
+S5,"Batarya
+öz tüketim",PV+EV,31.07,29.09,33.64,asiri_gerilim,0.06,0.00,0
+S5b,"Batarya
+tahminli tepe",PV,100.00,100.00,100.00,asiri_gerilim,0.01,0.00,0
+S5b,"Batarya
+tahminli tepe",EV,31.11,28.05,33.36,hat_asiri,0.06,0.00,0
+S5b,"Batarya
+tahminli tepe",PV+EV,100.00,100.00,100.00,asiri_gerilim,0.01,0.00,0
+S5c,"Batarya
+%50 ihracat",PV,88.00,78.18,96.97,asiri_gerilim,0.06,0.00,0
+S5c,"Batarya
+%50 ihracat",EV,31.11,27.88,33.45,hat_asiri,0.06,0.00,0
+S5c,"Batarya
+%50 ihracat",PV+EV,58.91,51.75,69.65,hat_asiri,0.04,0.00,0
+S6,Kombine (S1+S3+S4),PV,53.64,52.03,55.08,hat_asiri,0.06,0.28,0
+S6,Kombine (S1+S3+S4),EV,100.00,100.00,100.00,yok,0.00,0.00,0
+S6,Kombine (S1+S3+S4),PV+EV,53.64,52.03,55.15,hat_asiri,0.06,0.28,0

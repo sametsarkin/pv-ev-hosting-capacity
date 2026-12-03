@@ -1,0 +1,17 @@
+HC_PV_tek_yuzde,30.0
+HC_EV_tek_yuzde,30.0
+HC_PV+EV_esit_yuzde,20.0
+HC_PV_tek_enterpole_yuzde,30.384615384615383
+HC_EV_tek_enterpole_yuzde,31.020408163265305
+HC_PV+EV_esit_enterpole_yuzde,26.153846153846157
+EV_sinir_PV0,30.0
+EV_sinir_PV10,30.0
+EV_sinir_PV20,30.0
+EV_sinir_PV30,10.0
+EV_sinir_PV40,0.0
+EV_sinir_PV50,0.0
+EV_sinir_PV60,0.0
+EV_sinir_PV70,0.0
+EV_sinir_PV80,0.0
+EV_sinir_PV90,0.0
+EV_sinir_PV100,0.0
