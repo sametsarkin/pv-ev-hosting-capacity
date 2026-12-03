@@ -2,9 +2,9 @@
 
 Simulation code and results for the article
 
-> A. S. Sarkın, *Probabilistic assessment of the joint hosting capacity of rooftop photovoltaics and
-> electric vehicle charging in residential low-voltage distribution networks and comparison of
-> mitigation strategies* (under review).
+> A. S. Sarkın, *Joint hosting capacity of rooftop photovoltaics and electric vehicle charging in
+> residential low-voltage networks: A probabilistic assessment and paired comparison of mitigation
+> strategies* (under review).
 
 The study adapts the IEEE European LV test feeder (55 single-phase households) to the Turkish
 230/400 V base, models rooftop PV with PVGIS-SARAH3 irradiance for Ankara and home EV charging with a

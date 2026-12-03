@@ -1,0 +1,21 @@
+{
+  "title": "pv-ev-hosting-capacity: Simulation code and results for the joint PV–EV hosting capacity of a residential LV feeder (Türkiye)",
+  "upload_type": "software",
+  "description": "OpenDSS/Python simulation code and result files accompanying the article 'Joint hosting capacity of rooftop photovoltaics and electric vehicle charging in residential low-voltage networks: A probabilistic assessment and paired comparison of mitigation strategies' (under review). The IEEE European LV test feeder is adapted to the Turkish 230/400 V base; PV generation uses PVGIS-SARAH3 irradiance for Ankara and EV charging a Monte Carlo model based on Turkish mobility statistics. About 880,000 daily quasi-static time-series scenarios are solved and nine mitigation strategies are compared with common random numbers.",
+  "creators": [
+    {
+      "name": "SARKIN, Ali Samet",
+      "affiliation": "Department of Electrical and Energy, Osmaniye Korkut Ata University, 80000 Osmaniye, Türkiye",
+      "orcid": "0000-0001-6261-0531"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Hosting capacity",
+    "Photovoltaics",
+    "Electric vehicle charging",
+    "Low-voltage distribution network",
+    "Monte Carlo simulation",
+    "OpenDSS"
+  ]
+}
